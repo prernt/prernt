@@ -1,146 +1,108 @@
 # 👋 Hello, I'm Prerna!
 
-I'm a Data Engineer with 4+ years of production experience in fintech and financial services, currently completing my M.Sc. in Web and Data Science at the University of Koblenz. I'm passionate about building robust, scalable data systems that make messy, real-world data trustworthy and actionable. I care deeply about data quality because I've seen firsthand how it shapes the decisions organisations make.
+I'm an **AWS Certified Data Engineer** with 4+ years in industry (digital banking and financial services) and 3 years building data products in research. I'm completing my M.Sc. in Web and Data Science at the University of Koblenz. I build tested, observable pipelines that make messy, real-world data trustworthy. Lately I've been working on **pharma master data**: ISO IDMP, knowledge graphs and regulatory data quality.
 
 ---
 
-## 🎯 What Drives Me
+## 🌟 Featured Project
 
-**Reliability at Scale:** Designing pipelines that don't just work once but hold up in production across millions of records
+**[IDMP Graph Forge](https://github.com/prernt/idmp-graph-forge)**: ISO IDMP knowledge graph and data quality assessment
+🔗 [Live dashboard](https://idmp-graph-forge.streamlit.app)
 
-**Data Quality as a First-Class Citizen:** Building observability and validation into every layer of a pipeline, not bolting it on at the end
-
-**Research meets Engineering:** Bridging academic rigour (Springer-published, M.Sc. thesis deployed as a live ML platform) with the pragmatism of shipping production systems
-
-**Continuous Learning:** Staying current with the modern data stack - dbt, Spark, cloud-native tooling, and beyond
+- Tested Python pipeline that ingests public EMA (Excel) and openFDA (JSON) medicinal product data and harmonises 344 products across 5 substances. 271 records are quarantined with a reason, never dropped silently
+- RDF knowledge graph on the IDMP Ontology (IDMP-O): 9,552 triples validated with SHACL (0 violations), with salts linked to their parent substances through UNII codes
+- 8 SPARQL queries for business questions and a Streamlit dashboard that scores EMA PMS readiness (EU 19.6% vs US 100%). CI on GitHub Actions runs ruff, mypy and 36 tests
 
 ---
 
-## 🛠️ Technical Expertise
+## 🛠️ Technical Skills
 
-### Data Engineering & Pipelines
-
-#### Orchestration & Processing:
+#### Data Engineering:
 ```
-Apache Airflow, Apache Spark (PySpark), Kafka, RabbitMQ, Docker, Kubernetes
+ETL/ELT pipeline design, Apache Airflow, Apache Spark (PySpark), dbt, Delta Lake, data modelling
 ```
 
-#### Data Warehousing & Modelling:
+#### Databases & Warehousing:
 ```
-PostgreSQL, MongoDB, Kimball star schema, SCD Type 2, dbt
-```
-
-#### Knowledge Graphs & Semantic Data:
-```
-RDF, SPARQL, SHACL, rdflib, pySHACL, ontology mapping (ISO IDMP / IDMP-O)
+PostgreSQL, MongoDB, Amazon Redshift, AWS Athena
 ```
 
-#### Data Quality & Observability:
+#### Knowledge Graphs & Data Quality:
 ```
-Great Expectations, SHACL, Pydantic, Grafana, custom validation frameworks
-```
-
-#### CI/CD & DevOps:
-```
-GitHub Actions, GitLab CI/CD, AWS (S3, Lambda, EC2)
+RDF, SPARQL, SHACL, rdflib, ISO IDMP / IDMP-O, Pydantic, data validation and cleansing
 ```
 
-#### Programming:
+#### Cloud & DevOps:
 ```
-Python, SQL, PySpark, Bash (tooling: uv, ruff, mypy, pytest)
-```
-
-### Machine Learning & Analytics
-
-#### ML Engineering:
-```
-Scikit-learn, Streamlit (deployed ML platform: CurveQC), forecasting models
+AWS (S3, EC2, Lambda, Athena), Docker, Kubernetes, GitHub Actions, GitLab CI/CD
 ```
 
-#### Data Science:
+#### Programming & APIs:
 ```
-Pandas, NumPy, Matplotlib, Seaborn, statistical modelling
+Python, SQL, FastAPI, Flask, REST APIs, React
 ```
 
-#### NLP & AI:
+#### ML & AI:
 ```
-LLM integration, educational analytics, fairness-aware modelling
+Scikit-learn, OpenAI Whisper, GPT-4 integration, Hugging Face
+```
+
+#### Visualisation & Monitoring:
+```
+Streamlit, Plotly, Grafana, Tableau, Amazon QuickSight, KPI dashboarding
 ```
 
 ---
 
-## 🏢 Industry Experience
+## 🏢 Experience
 
-### 💊 Life Sciences & Pharma Data (portfolio)
-Harmonised EMA and FDA medicinal product data into an ISO IDMP knowledge graph
+### 🔬 Goethe University Frankfurt: Research Assistant, Database and Data Analytics (05/2023 – 03/2026)
+- Built data features for an athlete analytics platform used by sports scientists and coaches across seven German Olympic sports federations
+- Integrated a Whisper transcription service that turns athletes' spoken answers into structured data, cutting data entry effort by ~60%
+- Built a GPT-4 interface that generates and runs pandas code from plain-language requests, saving trainers 3-4 hours per week
+- Containerised the system with Docker and Nginx and added role-based access control
 
-Data quality risk assessment for EMA PMS readiness, with SHACL validation and SPARQL reporting
+### 💳 Finnew Solutions (Digital Banking): Data Quality & Platform Engineer (03/2019 – 03/2022)
+- Built Python and SQL pipelines moving partner-bank customer and transaction data into AWS (S3, Lambda, Athena), with fresh data available the same day
+- Automated 20+ daily pipelines with Apache Airflow (scheduling, monitoring, retries)
+- Modelled clean datasets for product and finance teams with dbt
+- Migrated reporting from Amazon Redshift to AWS Athena, cutting cloud data costs by 35% (~$4.9K per month)
+- Processed large MongoDB volumes with PySpark on Databricks and Delta Lake
 
-### 💳 Fintech & Financial Services
-Transaction event streaming for neobank products (Niyo Bharat and Niyo Global)
-
-Real-time ETL pipelines handling card transaction data at scale
-
-RabbitMQ-based event-driven architectures
-
-### 🏦 Enterprise Technology (TCS - Morgan Stanley)
-Goals Planning System platform development
-
-Data pipeline work supporting wealth management use cases
-
-### 🏟️ Sports Science Research (Goethe University Frankfurt)
-SCD Type 2 historisation and dbt-powered analytics for the BISp-funded in:prove programme
-
-Airflow-orchestrated ingestion with Docker and Grafana observability
+### 🏦 Tata Consultancy Services: Assistant System Engineer (10/2017 – 02/2019)
+- Validated client financial datasets in Python and SQL for goal-based financial planning models
+- Automated weekly KPI reporting, from 2 days to under 4 hours
 
 ---
 
-## 📈 What I Love to Build
+## 🗞️ More Projects & Publications
 
-**End-to-End Pipelines:** From raw ingestion through transformation, validation, and serving
+**GrowthQA**: automated quality assurance and model selection for biological growth curves (M.Sc. thesis)
+ML ensemble plus rule-based checks (0.84 balanced accuracy, 0.92 ROC-AUC). Reimplemented the Grofit R package in Python and deployed it as a library and Streamlit app
+🔗 [Live app](https://curveqc.streamlit.app)
 
-**Scalable Architectures:** Systems designed to grow without being redesigned
-
-**Observable Systems:** Pipelines where failures are visible, not silent
-
-**Research-Backed Solutions:** Bringing academic thinking to practical engineering problems
-
----
-
-## 🌟 Current Focus
-
-💊 Pharma master data: ISO IDMP, knowledge graphs, RDF/SPARQL and regulatory data quality
-
-🔬 AWS cloud deployments - event-driven architectures with S3, Lambda, EC2, and GitHub Actions CI/CD
-
-📊 Advanced data quality frameworks and pipeline observability
-
-🧪 ML platforms for scientific data (biological growth-curve QC)
-
-📝 Fairness and ethics in data-driven systems (ICL 2025 paper)
-
-🚀 Open to Data Engineer roles in Germany and across the EU (on-site, hybrid or remote)
-
----
-
-## 🗞️ Publications & Projects
-
-**IDMP Graph Forge** - Pipeline that turns public EMA and FDA product data into an ISO IDMP knowledge graph (IDMP-O), validates it with SHACL and runs a data quality risk assessment in SPARQL. 344 products, 9,552 triples, 0 violations; EU PMS readiness 19.6% vs US 100%
-🔗 [Live dashboard](https://idmp-graph-forge.streamlit.app) · [Code](https://github.com/prernt/idmp-graph-forge)
+**🥇 Industrial AI Challenge Winner**: ADIGE S.p.A. - BLM Group (Trento, Italy, 2024)
+Demand forecasting for three machine models at 83–92% accuracy
+🔗 [Project files](https://drive.google.com/drive/folders/1FizMPRnG_CWfZNPQPKcWueu73Aw4pwn6?usp=sharing)
 
 **Predicting Performance, Risking Fairness: The Ethical Dilemma of Educational Analytics**
-*ICL 2025 - Springer* | Co-authored with Stefania Zourlidou and Frank Hopfgartner
-
-**CurveQC** - Deployed M.Sc. thesis: an ML platform for biological growth-curve quality assessment
-🔗 [curveqc.streamlit.app](https://curveqc.streamlit.app)
-
-**Industrial AI Hackathon (Italy)** - 🥇 Winner with a forecasting model exceeding 90% accuracy
+Springer Nature, 2026 · 🔗 [DOI 10.1007/978-3-032-18888-5_22](https://doi.org/10.1007/978-3-032-18888-5_22)
 
 ---
 
-## 📫 Let's Connect!
+## 🎓 Education & Certifications
 
-I'm always happy to talk about data engineering, pipeline architecture, data quality, or anything at the intersection of research and real-world systems.
+- **M.Sc. Web and Data Science**, University of Koblenz (2022 – 2026), incl. Erasmus semester at the University of Trento
+- **B.Tech Information Technology**, Banasthali University (2013 – 2017)
+- **AWS Certified Data Engineer – Associate** · [verify on Credly](https://www.credly.com/badges/f146c23a-d477-494f-bf69-604ff8b34178/public_url)
+- **AWS Microcredential: Data Streaming Demonstrated** · [verify on Credly](https://www.credly.com/badges/fbdfd5f7-5328-430b-bc57-9bf1ff0f8365/public_url)
 
-🔗 [LinkedIn](https://www.linkedin.com/in/prerna-thapliyal)
-🐙 [GitHub](https://github.com/prernt)
+🗣️ English (fluent) · Hindi (native) · German (A2, actively improving)
+
+---
+
+## 📫 Let's Connect
+
+📍 Germany. Open to Data Engineer roles in Germany and across the EU
+
+🔗 [LinkedIn](https://www.linkedin.com/in/prernt) · 🐙 [GitHub](https://github.com/prernt)
