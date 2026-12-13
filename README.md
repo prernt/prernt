@@ -1,6 +1,6 @@
 # 👋 Hello, I'm Prerna!
 
-I'm an **AWS Certified Data Engineer** with 4+ years in industry (digital banking and financial services) and 3 years building data products in research. I'm completing my M.Sc. in Web and Data Science at the University of Koblenz. I build tested, observable pipelines that make messy, real-world data trustworthy. Lately I've been working on **pharma master data**: ISO IDMP, knowledge graphs and regulatory data quality.
+I'm an **AWS Certified Data Engineer** with 4+ years in industry (digital banking and financial services) and 3 years building data products in research. I have completed my M.Sc. in Web and Data Science at the University of Koblenz. I build tested, observable pipelines that make messy, real-world data trustworthy. 
 
 ---
 
