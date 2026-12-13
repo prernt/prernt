@@ -22,7 +22,7 @@ I'm a Data Engineer with 4+ years of production experience in fintech and financ
 
 #### Orchestration & Processing:
 ```
-Apache Airflow, Apache Spark (PySpark), Kafka (RabbitMQ), Docker, Kubernetes
+Apache Airflow, Apache Spark (PySpark), Kafka, RabbitMQ, Docker, Kubernetes
 ```
 
 #### Data Warehousing & Modelling:
@@ -30,9 +30,14 @@ Apache Airflow, Apache Spark (PySpark), Kafka (RabbitMQ), Docker, Kubernetes
 PostgreSQL, MongoDB, Kimball star schema, SCD Type 2, dbt
 ```
 
+#### Knowledge Graphs & Semantic Data:
+```
+RDF, SPARQL, SHACL, rdflib, pySHACL, ontology mapping (ISO IDMP / IDMP-O)
+```
+
 #### Data Quality & Observability:
 ```
-Great Expectations, Grafana, custom validation frameworks
+Great Expectations, SHACL, Pydantic, Grafana, custom validation frameworks
 ```
 
 #### CI/CD & DevOps:
@@ -42,7 +47,7 @@ GitHub Actions, GitLab CI/CD, AWS (S3, Lambda, EC2)
 
 #### Programming:
 ```
-Python, SQL, PySpark, Bash
+Python, SQL, PySpark, Bash (tooling: uv, ruff, mypy, pytest)
 ```
 
 ### Machine Learning & Analytics
@@ -65,6 +70,11 @@ LLM integration, educational analytics, fairness-aware modelling
 ---
 
 ## 🏢 Industry Experience
+
+### 💊 Life Sciences & Pharma Data (portfolio)
+Harmonised EMA and FDA medicinal product data into an ISO IDMP knowledge graph
+
+Data quality risk assessment for EMA PMS readiness, with SHACL validation and SPARQL reporting
 
 ### 💳 Fintech & Financial Services
 Transaction event streaming for neobank products (Niyo Bharat and Niyo Global)
@@ -99,6 +109,8 @@ Airflow-orchestrated ingestion with Docker and Grafana observability
 
 ## 🌟 Current Focus
 
+💊 Pharma master data: ISO IDMP, knowledge graphs, RDF/SPARQL and regulatory data quality
+
 🔬 AWS cloud deployments - event-driven architectures with S3, Lambda, EC2, and GitHub Actions CI/CD
 
 📊 Advanced data quality frameworks and pipeline observability
@@ -107,11 +119,14 @@ Airflow-orchestrated ingestion with Docker and Grafana observability
 
 📝 Fairness and ethics in data-driven systems (ICL 2025 paper)
 
-🚀 Targeting junior/mid-level Data Engineer roles in Germany
+🚀 Open to Data Engineer roles in Germany and across the EU (on-site, hybrid or remote)
 
 ---
 
 ## 🗞️ Publications & Projects
+
+**IDMP Graph Forge** - Pipeline that turns public EMA and FDA product data into an ISO IDMP knowledge graph (IDMP-O), validates it with SHACL and runs a data quality risk assessment in SPARQL. 344 products, 9,552 triples, 0 violations; EU PMS readiness 19.6% vs US 100%
+🔗 [Live dashboard](https://idmp-graph-forge.streamlit.app) · [Code](https://github.com/prernt/idmp-graph-forge)
 
 **Predicting Performance, Risking Fairness: The Ethical Dilemma of Educational Analytics**
 *ICL 2025 - Springer* | Co-authored with Stefania Zourlidou and Frank Hopfgartner
@@ -128,4 +143,4 @@ Airflow-orchestrated ingestion with Docker and Grafana observability
 I'm always happy to talk about data engineering, pipeline architecture, data quality, or anything at the intersection of research and real-world systems.
 
 🔗 [LinkedIn](https://www.linkedin.com/in/prerna-thapliyal)
-🐙 [GitHub](https://github.com/prerna-thapliyal)
+🐙 [GitHub](https://github.com/prernt)
